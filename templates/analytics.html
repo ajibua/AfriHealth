@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Analytics Dashboard - AfriHealth</title>
+    <link rel="stylesheet" href="/static/css/style.css">
+    <link rel="stylesheet" href="/static/css/analytics.css">
+</head>
+<body>
+    <div class="dashboard-container">
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <svg class="logo-icon" width="32" height="32" viewBox="0 0 32 32" fill="none">
+                    <path d="M16 2L16 30M2 16L30 16" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
+                    <circle cx="16" cy="16" r="12" stroke="currentColor" stroke-width="2" fill="none"/>
+                </svg>
+                <span class="brand-name">AfriHealth</span>
+            </div>
+            <nav class="sidebar-nav">
+                <a href="/" class="nav-item">
+                    <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                        <path d="M3 10L10 3L17 10V17H12V13H8V17H3V10Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+                    </svg>
+                    <span>Home</span>
+                </a>
+                <a href="/analytics" class="nav-item active">
+                    <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                        <rect x="3" y="10" width="4" height="7" stroke="currentColor" stroke-width="2"/>
+                        <rect x="8" y="6" width="4" height="11" stroke="currentColor" stroke-width="2"/>
+                        <rect x="13" y="3" width="4" height="14" stroke="currentColor" stroke-width="2"/>
+                    </svg>
+                    <span>Analytics</span>
+                </a>
+                <a href="/health-tools" class="nav-item">
+                    <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                        <path d="M10 2V18M2 10H18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                        <circle cx="10" cy="10" r="7" stroke="currentColor" stroke-width="2" fill="none"/>
+                    </svg>
+                    <span>Health Tools</span>
+                </a>
+                <a href="/intake" class="nav-item">
+                    <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                        <rect x="3" y="3" width="14" height="14" rx="2" stroke="currentColor" stroke-width="2"/>
+                        <path d="M10 7V13M7 10H13" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                    </svg>
+                    <span>New Assessment</span>
+                </a>
+            </nav>
+        </aside>
+
+        <main class="dashboard-main">
+            <header class="dashboard-header">
+                <div>
+                    <h1 class="dashboard-title">Analytics Dashboard</h1>
+                    <p class="dashboard-subtitle">Real-time insights and performance metrics</p>
+                </div>
+                <div class="header-actions">
+                    <select class="time-filter">
+                        <option value="today">Today</option>
+                        <option value="week" selected>Last 7 Days</option>
+                        <option value="month">Last 30 Days</option>
+                        <option value="year">Last Year</option>
+                    </select>
+                </div>
+            </header>
+
+            <div class="metrics-grid">
+                <div class="metric-card">
+                    <div class="metric-icon metric-primary">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                            <circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="2"/>
+                            <path d="M12 6V12L16 14" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                        </svg>
+                    </div>
+                    <div class="metric-content">
+                        <div class="metric-label">Total Assessments</div>
+                        <div class="metric-value">{{ analytics.total_assessments }}</div>
+                        <div class="metric-change positive">
+                            <svg width="12" height="12" viewBox="0 0 12 12" fill="none">
+                                <path d="M6 10V2M6 2L2 6M6 2L10 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                            <span>{{ analytics.assessment_change }}% from last period</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="metric-card">
+                    <div class="metric-icon metric-success">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                            <path d="M5 13L9 17L19 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </div>
+                    <div class="metric-content">
+                        <div class="metric-label">Avg Response Time</div>
+                        <div class="metric-value">{{ analytics.avg_response_time }}s</div>
+                        <div class="metric-change positive">
+                            <svg width="12" height="12" viewBox="0 0 12 12" fill="none">
+                                <path d="M6 10V2M6 2L2 6M6 2L10 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                            <span>15% faster</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="metric-card">
+                    <div class="metric-icon metric-warning">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                            <circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="2"/>
+                            <path d="M12 8V12M12 16H12.01" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                        </svg>
+                    </div>
+                    <div class="metric-content">
+                        <div class="metric-label">Accuracy Rate</div>
+                        <div class="metric-value">{{ analytics.accuracy_rate }}%</div>
+                        <div class="metric-change positive">
+                            <svg width="12" height="12" viewBox="0 0 12 12" fill="none">
+                                <path d="M6 10V2M6 2L2 6M6 2L10 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                            <span>2% improvement</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="metric-card">
+                    <div class="metric-icon metric-info">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                            <circle cx="12" cy="8" r="3" stroke="currentColor" stroke-width="2"/>
+                            <path d="M6 20C6 16 8 14 12 14C16 14 18 16 18 20" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                        </svg>
+                    </div>
+                    <div class="metric-content">
+                        <div class="metric-label">Active Users</div>
+                        <div class="metric-value">{{ analytics.active_users }}</div>
+                        <div class="metric-change positive">
+                            <svg width="12" height="12" viewBox="0 0 12 12" fill="none">
+                                <path d="M6 10V2M6 2L2 6M6 2L10 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                            <span>{{ analytics.user_growth }}% growth</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="charts-grid">
+                <div class="chart-card">
+                    <div class="chart-header">
+                        <h3 class="chart-title">Urgency Level Distribution</h3>
+                        <select class="chart-filter">
+                            <option value="week">This Week</option>
+                            <option value="month">This Month</option>
+                        </select>
+                    </div>
+                    <div class="chart-content">
+                        <div class="urgency-chart">
+                            <div class="urgency-bar">
+                                <div class="urgency-segment urgency-low-bg" style="width: {{ analytics.urgency_distribution.low }}%">
+                                    <span class="urgency-label">Low: {{ analytics.urgency_distribution.low }}%</span>
+                                </div>
+                                <div class="urgency-segment urgency-medium-bg" style="width: {{ analytics.urgency_distribution.medium }}%">
+                                    <span class="urgency-label">Medium: {{ analytics.urgency_distribution.medium }}%</span>
+                                </div>
+                                <div class="urgency-segment urgency-high-bg" style="width: {{ analytics.urgency_distribution.high }}%">
+                                    <span class="urgency-label">High: {{ analytics.urgency_distribution.high }}%</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="urgency-legend">
+                            <div class="legend-item">
+                                <span class="legend-color urgency-low-bg"></span>
+                                <span class="legend-text">Low Urgency ({{ analytics.urgency_counts.low }} cases)</span>
+                            </div>
+                            <div class="legend-item">
+                                <span class="legend-color urgency-medium-bg"></span>
+                                <span class="legend-text">Medium Urgency ({{ analytics.urgency_counts.medium }} cases)</span>
+                            </div>
+                            <div class="legend-item">
+                                <span class="legend-color urgency-high-bg"></span>
+                                <span class="legend-text">High Urgency ({{ analytics.urgency_counts.high }} cases)</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="chart-card">
+                    <div class="chart-header">
+                        <h3 class="chart-title">Assessment Trends</h3>
+                        <select class="chart-filter">
+                            <option value="week">Last 7 Days</option>
+                            <option value="month">Last 30 Days</option>
+                        </select>
+                    </div>
+                    <div class="chart-content">
+                        <div class="trend-chart">
+                            {% for day in analytics.daily_trends %}
+                            <div class="trend-bar-container">
+                                <div class="trend-bar" style="height: {{ day.percentage }}%">
+                                    <span class="trend-value">{{ day.count }}</span>
+                                </div>
+                                <div class="trend-label">{{ day.day }}</div>
+                            </div>
+                            {% endfor %}
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="insights-grid">
+                <div class="insight-card">
+                    <div class="insight-header">
+                        <h3 class="insight-title">Key Insights</h3>
+                    </div>
+                    <div class="insight-list">
+                        <div class="insight-item">
+                            <div class="insight-icon insight-success">
+                                <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                                    <path d="M3 8L6 11L13 4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                </svg>
+                            </div>
+                            <div class="insight-content">
+                                <div class="insight-text">Peak usage hours: 9 AM - 12 PM</div>
+                                <div class="insight-subtext">Consider scaling resources during these hours</div>
+                            </div>
+                        </div>
+                        <div class="insight-item">
+                            <div class="insight-icon insight-warning">
+                                <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                                    <circle cx="8" cy="8" r="6" stroke="currentColor" stroke-width="2"/>
+                                    <path d="M8 5V8M8 11H8.01" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                                </svg>
+                            </div>
+                            <div class="insight-content">
+                                <div class="insight-text">65% of assessments result in urgent care recommendations</div>
+                                <div class="insight-subtext">Higher than average - review triage criteria</div>
+                            </div>
+                        </div>
+                        <div class="insight-item">
+                            <div class="insight-icon insight-info">
+                                <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                                    <circle cx="8" cy="8" r="6" stroke="currentColor" stroke-width="2"/>
+                                    <path d="M8 8V11M8 5H8.01" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                                </svg>
+                            </div>
+                            <div class="insight-content">
+                                <div class="insight-text">Average patient age: 42 years</div>
+                                <div class="insight-subtext">Most common age group: 35-50 years</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="insight-card">
+                    <div class="insight-header">
+                        <h3 class="insight-title">System Performance</h3>
+                    </div>
+                    <div class="performance-metrics">
+                        <div class="performance-item">
+                            <div class="performance-label">API Uptime</div>
+                            <div class="performance-bar">
+                                <div class="performance-fill" style="width: 99.9%"></div>
+                            </div>
+                            <div class="performance-value">99.9%</div>
+                        </div>
+                        <div class="performance-item">
+                            <div class="performance-label">Model Accuracy</div>
+                            <div class="performance-bar">
+                                <div class="performance-fill" style="width: 95%"></div>
+                            </div>
+                            <div class="performance-value">95%</div>
+                        </div>
+                        <div class="performance-item">
+                            <div class="performance-label">User Satisfaction</div>
+                            <div class="performance-bar">
+                                <div class="performance-fill" style="width: 92%"></div>
+                            </div>
+                            <div class="performance-value">92%</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="/static/js/analytics.js"></script>
+</body>
+</html>

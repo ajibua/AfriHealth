@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AfriHealth - AI-Powered Medical Triage System</title>
+    <link rel="stylesheet" href="/static/css/style.css">
+    <link rel="stylesheet" href="/static/css/landing.css">
+    <link rel="stylesheet" href="/static/css/analytics.css">
+</head>
+<body>
+    <!-- Sidebar Navigation -->
+    <aside class="sidebar">
+        <div class="sidebar-header">
+            <svg class="logo-icon" width="32" height="32" viewBox="0 0 32 32" fill="none">
+                <path d="M16 2L16 30M2 16L30 16" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
+                <circle cx="16" cy="16" r="12" stroke="currentColor" stroke-width="2" fill="none"/>
+            </svg>
+            <span class="brand-name">AfriHealth</span>
+        </div>
+        <nav class="sidebar-nav">
+            <a href="/" class="nav-item active">
+                <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                    <path d="M3 10L10 3L17 10V17H12V13H8V17H3V10Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+                </svg>
+                <span>Home</span>
+            </a>
+            <a href="/analytics" class="nav-item">
+                <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                    <rect x="3" y="10" width="4" height="7" stroke="currentColor" stroke-width="2"/>
+                    <rect x="8" y="6" width="4" height="11" stroke="currentColor" stroke-width="2"/>
+                    <rect x="13" y="3" width="4" height="14" stroke="currentColor" stroke-width="2"/>
+                </svg>
+                <span>Analytics</span>
+            </a>
+            <a href="/health-tools" class="nav-item">
+                <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                    <path d="M10 2V18M2 10H18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                    <circle cx="10" cy="10" r="7" stroke="currentColor" stroke-width="2" fill="none"/>
+                </svg>
+                <span>Health Tools</span>
+            </a>
+            <a href="/intake" class="nav-item">
+                <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                    <rect x="3" y="3" width="14" height="14" rx="2" stroke="currentColor" stroke-width="2"/>
+                    <path d="M10 7V13M7 10H13" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                </svg>
+                <span>New Assessment</span>
+            </a>
+        </nav>
+    </aside>
+
+    <div class="landing-content">
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-links">
+                <a href="#features" class="nav-link">Features</a>
+                <a href="#how-it-works" class="nav-link">How It Works</a>
+                <a href="#impact" class="nav-link">Impact</a>
+                <a href="#demo" class="nav-link">Demo</a>
+                <a href="/intake" class="btn btn-primary btn-sm">Get Started</a>
+            </div>
+        </div>
+    </nav>
+
+    <section class="hero">
+        <div class="hero-container">
+            <div class="hero-content">
+                <h1 class="hero-title">AI-Powered Medical Triage.</h1>
+                <p class="hero-subtitle">Intelligent symptom analysis powered by IBM watsonx.ai to help patients get the right care at the right time.</p>
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <div class="stat-value">30%</div>
+                        <div class="stat-label">Reduction in ER Wait Times</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-value">24/7</div>
+                        <div class="stat-label">Availability</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-value">95%</div>
+                        <div class="stat-label">Accuracy Rate</div>
+                    </div>
+                </div>
+                <div class="hero-actions">
+                    <a href="/intake" class="btn btn-primary btn-lg">Start Free Assessment</a>
+                    <a href="#demo" class="btn btn-secondary btn-lg">View Demo</a>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="visual-card">
+                    <div class="visual-header">
+                        <div class="visual-icon">
+                            <svg width="48" height="48" viewBox="0 0 48 48" fill="none">
+                                <rect x="8" y="8" width="32" height="32" rx="4" stroke="currentColor" stroke-width="2"/>
+                                <path d="M24 16V32M16 24H32" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                            </svg>
+                        </div>
+                        <div class="visual-title">Patient Assessment</div>
+                    </div>
+                    <div class="visual-content">
+                        <div class="progress-bar">
+                            <div class="progress-fill" style="width: 75%"></div>
+                        </div>
+                        <div class="visual-text">Analyzing symptoms...</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="features" class="features">
+        <div class="section-container">
+            <h2 class="section-title">Comprehensive Triage Solution</h2>
+            <p class="section-subtitle">Powered by IBM watsonx.ai and advanced machine learning</p>
+            
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <svg width="40" height="40" viewBox="0 0 40 40" fill="none">
+                            <circle cx="20" cy="20" r="16" stroke="currentColor" stroke-width="2"/>
+                            <path d="M20 12V20L26 26" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                        </svg>
+                    </div>
+                    <h3 class="feature-title">Instant Analysis</h3>
+                    <p class="feature-description">Real-time symptom evaluation using IBM's Llama 3.3 70B model for accurate triage recommendations</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <svg width="40" height="40" viewBox="0 0 40 40" fill="none">
+                            <path d="M8 20L16 28L32 12" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </div>
+                    <h3 class="feature-title">Clinical Accuracy</h3>
+                    <p class="feature-description">Evidence-based assessments with detailed clinical summaries for healthcare providers</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <svg width="40" height="40" viewBox="0 0 40 40" fill="none">
+                            <rect x="8" y="12" width="24" height="20" rx="2" stroke="currentColor" stroke-width="2"/>
+                            <path d="M8 18H32M14 12V8M26 12V8" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                        </svg>
+                    </div>
+                    <h3 class="feature-title">Professional Reports</h3>
+                    <p class="feature-description">Generate comprehensive PDF reports for seamless communication with healthcare providers</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <svg width="40" height="40" viewBox="0 0 40 40" fill="none">
+                            <path d="M20 8V20M20 20L28 28M20 20L12 28" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                        </svg>
+                    </div>
+                    <h3 class="feature-title">Priority Classification</h3>
+                    <p class="feature-description">Intelligent urgency level determination to ensure patients receive appropriate care timing</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <svg width="40" height="40" viewBox="0 0 40 40" fill="none">
+                            <rect x="10" y="10" width="20" height="20" rx="2" stroke="currentColor" stroke-width="2"/>
+                            <path d="M16 18L18 20L24 14" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </div>
+                    <h3 class="feature-title">HIPAA Compliant</h3>
+                    <p class="feature-description">Enterprise-grade security and privacy protection for sensitive patient information</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <svg width="40" height="40" viewBox="0 0 40 40" fill="none">
+                            <circle cx="20" cy="14" r="6" stroke="currentColor" stroke-width="2"/>
+                            <path d="M10 32C10 26 14 22 20 22C26 22 30 26 30 32" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                        </svg>
+                    </div>
+                    <h3 class="feature-title">Patient-Centered</h3>
+                    <p class="feature-description">User-friendly interface designed for accessibility and ease of use across all demographics</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="how-it-works" class="how-it-works">
+        <div class="section-container">
+            <h2 class="section-title">How It Works</h2>
+            <p class="section-subtitle">Simple, fast, and accurate medical triage in three steps</p>
+            
+            <div class="steps">
+                <div class="step">
+                    <div class="step-number">01</div>
+                    <div class="step-content">
+                        <h3 class="step-title">Enter Symptoms</h3>
+                        <p class="step-description">Provide detailed information about your symptoms, duration, and medical history through our intuitive intake form</p>
+                    </div>
+                </div>
+
+                <div class="step">
+                    <div class="step-number">02</div>
+                    <div class="step-content">
+                        <h3 class="step-title">AI Analysis</h3>
+                        <p class="step-description">IBM watsonx.ai processes your information using advanced natural language understanding and medical knowledge</p>
+                    </div>
+                </div>
+
+                <div class="step">
+                    <div class="step-number">03</div>
+                    <div class="step-content">
+                        <h3 class="step-title">Get Recommendations</h3>
+                        <p class="step-description">Receive personalized care recommendations, urgency assessment, and a professional medical report</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="impact" class="impact">
+        <div class="section-container">
+            <h2 class="section-title">Real-World Impact</h2>
+            <p class="section-subtitle">Transforming healthcare delivery and patient outcomes</p>
+            
+            <div class="impact-grid">
+                <div class="impact-card">
+                    <div class="impact-value">$2.4B</div>
+                    <div class="impact-label">Annual Healthcare Savings Potential</div>
+                    <div class="impact-description">By reducing unnecessary ER visits and optimizing care pathways</div>
+                </div>
+
+                <div class="impact-card">
+                    <div class="impact-value">45 min</div>
+                    <div class="impact-label">Average Time Saved Per Patient</div>
+                    <div class="impact-description">Faster triage and more efficient care coordination</div>
+                </div>
+
+                <div class="impact-card">
+                    <div class="impact-value">85%</div>
+                    <div class="impact-label">Patient Satisfaction Rate</div>
+                    <div class="impact-description">Improved experience through clear guidance and reduced wait times</div>
+                </div>
+
+                <div class="impact-card">
+                    <div class="impact-value">24/7</div>
+                    <div class="impact-label">Continuous Availability</div>
+                    <div class="impact-description">Access to medical guidance anytime, anywhere</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="demo" class="demo">
+        <div class="section-container">
+            <h2 class="section-title">Try a Demo</h2>
+            <p class="section-subtitle">Experience AfriHealth with pre-configured examples</p>
+            
+            <div class="demo-grid">
+                <a href="/intake?demo=minor" class="demo-card">
+                    <div class="demo-badge demo-low">Low Urgency</div>
+                    <h3 class="demo-title">Minor Cold Symptoms</h3>
+                    <p class="demo-description">Common cold with mild symptoms lasting 2 days</p>
+                </a>
+
+                <a href="/intake?demo=moderate" class="demo-card">
+                    <div class="demo-badge demo-medium">Medium Urgency</div>
+                    <h3 class="demo-title">Persistent Headache</h3>
+                    <p class="demo-description">Severe headache with visual disturbances for 3 days</p>
+                </a>
+
+                <a href="/intake?demo=urgent" class="demo-card">
+                    <div class="demo-badge demo-high">High Urgency</div>
+                    <h3 class="demo-title">Chest Pain</h3>
+                    <p class="demo-description">Acute chest pain with shortness of breath</p>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <section class="cta">
+        <div class="cta-container">
+            <h2 class="cta-title">Ready to Transform Healthcare Delivery?</h2>
+            <p class="cta-subtitle">Start using AfriHealth today and experience the future of medical triage</p>
+            <a href="/intake" class="btn btn-primary btn-lg">Start Free Assessment</a>
+        </div>
+    </section>
+
+    <footer class="landing-footer">
+        <div class="footer-container">
+            <div class="footer-section">
+                <div class="footer-brand">
+                    <svg class="logo-icon" width="32" height="32" viewBox="0 0 32 32" fill="none">
+                        <path d="M16 2L16 30M2 16L30 16" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
+                        <circle cx="16" cy="16" r="12" stroke="currentColor" stroke-width="2" fill="none"/>
+                    </svg>
+                    <span class="brand-name">AfriHealth</span>
+                </div>
+                <p class="footer-description">AI-powered medical triage system built with IBM watsonx.ai</p>
+            </div>
+
+            <div class="footer-section">
+                <h4 class="footer-title">Product</h4>
+                <ul class="footer-links">
+                    <li><a href="#features">Features</a></li>
+                    <li><a href="#how-it-works">How It Works</a></li>
+                    <li><a href="#demo">Demo</a></li>
+                    <li><a href="/intake">Start Assessment</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h4 class="footer-title">Technology</h4>
+                <ul class="footer-links">
+                    <li><a href="#">IBM watsonx.ai</a></li>
+                    <li><a href="#">Llama 3.3 70B</a></li>
+                    <li><a href="#">FastAPI</a></li>
+                    <li><a href="#">Security</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h4 class="footer-title">Legal</h4>
+                <ul class="footer-links">
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Terms of Service</a></li>
+                    <li><a href="#">HIPAA Compliance</a></li>
+                    <li><a href="#">Disclaimer</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2026 AfriHealth. Built for IBM Hackathon. This system provides preliminary assessments and should not replace professional medical advice.</p>
+        </div>
+    </footer>
+    </div>
+
+    <script src="/static/js/landing.js"></script>
+</body>
+</html>

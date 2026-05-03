@@ -1,0 +1,69 @@
+# ── Python ───────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pdb
+*.egg
+*.egg-info/
+dist/
+build/
+eggs/
+parts/
+var/
+sdist/
+develop-eggs/
+.installed.cfg
+lib/
+lib64/
+wheels/
+
+# Virtual environments
+.env
+.venv
+env/
+venv/
+ENV/
+
+# Environment variables / secrets
+*.env
+.env.*
+!.env.example
+
+# ── Testing & Coverage ───────────────────────────────────
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+nosetests.xml
+coverage.xml
+*.cover
+
+# ── Logs & Databases ─────────────────────────────────────
+*.log
+*.sqlite
+*.sqlite3
+*.db
+
+# ── OS Files ─────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ── Generated / Temp Files ───────────────────────────────
+*.tmp
+*.bak
+*.swp
+*.swo
+*~
+
+# ── PDF Reports (generated at runtime) ───────────────────
+reports/
+generated_reports/
+*.pdf
+
+# ── IBM Bob Sessions — KEEP THESE IN GIT ─────────────────
+# The bob_sessions folder is required for hackathon submission.
+# Do NOT add bob_sessions/ to this file.
+!bob_sessions/
+!bob_sessions/**
